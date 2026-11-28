@@ -823,6 +823,9 @@ WAJIB format JSON valid berikut (tanpa markdown \`\`\`json):
 
       setResultData(finalResult);
       showNotice("Materi lengkap, 1 Kisi-Kisi & 3 Paket Soal (A, B, C) berhasil dibuat!");
+      setTimeout(() => {
+        document.getElementById('hasil-generate')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 150);
 
       // Generate gambar secara bertahap di latar belakang (Materi + Paket A, B, C)
       setTimeout(async () => {
@@ -2321,10 +2324,10 @@ WAJIB format JSON valid berikut (tanpa markdown \`\`\`json):
       </header>
 
       {/* Main Content */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <main className="max-w-5xl mx-auto px-4 sm:px-6 mt-6 space-y-6">
         
-        {/* PANEL KIRI: FORM PENGATURAN & UPLOAD MATERI */}
-        <div className="lg:col-span-5 space-y-6">
+        {/* PANEL ATAS: FORM PENGATURAN & UPLOAD MATERI */}
+        <div className="space-y-6">
           <form onSubmit={handleGenerate} className="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
             <div className="bg-emerald-50/70 border-b border-emerald-100 px-6 py-4 flex items-center justify-between">
               <h2 className="font-extrabold text-[#0d6e52] flex items-center gap-2 text-sm uppercase tracking-wider">
@@ -2699,8 +2702,8 @@ WAJIB format JSON valid berikut (tanpa markdown \`\`\`json):
           </form>
         </div>
 
-        {/* PANEL KANAN: HASIL GENERATE SOAL & KISI-KISI */}
-        <div className="lg:col-span-7">
+        {/* PANEL BAWAH: HASIL GENERATE SOAL & KISI-KISI */}
+        <div id="hasil-generate" className="w-full">
           {!resultData && !isLoading && (
             <div className="bg-white rounded-2xl border border-slate-200 p-12 text-center shadow-sm">
               <div className="w-16 h-16 bg-emerald-50 text-[#0d6e52] rounded-2xl flex items-center justify-center mx-auto mb-4">
