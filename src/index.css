@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.arabic-naskhi {
+  font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif !important;
+  font-size: 14pt !important;
+  line-height: 1.9 !important;
+  direction: rtl;
+  unicode-bidi: isolate;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Generator Soal AI SD (3 Paket)",
+  "description": "Aplikasi generator materi pembelajaran lengkap, kisi-kisi, pedoman penskoran, dan 3 paket soal Kurikulum Merdeka SD berbasis AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
